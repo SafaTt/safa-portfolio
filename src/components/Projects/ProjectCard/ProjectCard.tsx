@@ -1,8 +1,10 @@
+
 import "./ProjectCard.css";
 
-interface Project {
+export interface Project {
   id: number;
   title: string;
+  organization?: string;
   description: string;
   contribution: string;
   technologies: string[];
@@ -18,7 +20,7 @@ interface ProjectCardProps {
 
 function ProjectCard({ project }: ProjectCardProps) {
   return (
-    <article className={`project-card`}>
+    <article className="project-card">
       <div className="project-card__image">
         <img
           src={project.image}
@@ -43,7 +45,15 @@ function ProjectCard({ project }: ProjectCardProps) {
 
         <h3>{project.title}</h3>
 
-        <p className="project-card__description">{project.description}</p>
+        {project.organization && (
+          <span className="project-card__organization">
+            {project.organization}
+          </span>
+        )}
+
+        <p className="project-card__description">
+          {project.description}
+        </p>
 
         {project.impact && (
           <div className="project-card__impact">
@@ -59,7 +69,11 @@ function ProjectCard({ project }: ProjectCardProps) {
 
         {project.linkUrl && project.linkLabel && (
           <div className="project-card__links">
-            <a href={project.linkUrl} target="_blank" rel="noopener noreferrer">
+            <a
+              href={project.linkUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               {project.linkLabel} ↗
             </a>
           </div>

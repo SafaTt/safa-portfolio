@@ -1,15 +1,17 @@
+
 import "./Projects.css";
-import ProjectCard from "./ProjectCard/ProjectCard";
+import ProjectCard, { type Project } from "./ProjectCard/ProjectCard";
 
 import clictoeatImg from "../../assets/Projects/clictoeat.webp";
 import coachupImg from "../../assets/Projects/coachup.webp";
 import clicclaimImg from "../../assets/Projects/cliclaim.webp";
 import rugbyappImg from "../../assets/Projects/rugbyapp.webp";
 
-const projects = [
+const projects: Project[] = [
   {
     id: 1,
     title: "ClicToEat",
+    organization: "IPACT Consult Inc.",
     description:
       "Restaurant management and ordering platform built for real-world business operations.",
     contribution: "Full-Stack Web Development",
@@ -22,6 +24,7 @@ const projects = [
   {
     id: 2,
     title: "CoachUp",
+    organization: "Beekee",
     description:
       "Educational mobile application designed for multilingual and offline learning experiences.",
     contribution: "Mobile Development",
@@ -35,6 +38,7 @@ const projects = [
   {
     id: 3,
     title: "CliClaim",
+    organization: "IPACT Consult Inc.",
     description:
       "Mobile application for managing institutional claims and related workflows.",
     contribution: "Mobile & Backend Development",
@@ -48,6 +52,7 @@ const projects = [
   {
     id: 4,
     title: "RugbyApp",
+    organization: "Freelance Project",
     description:
       "Real-time mobile application built around interactive sports experiences.",
     contribution: "Full-Stack Development",
@@ -70,8 +75,8 @@ function Projects() {
             <h2>Selected work</h2>
 
             <p>
-              A selection of web and mobile products I've contributed to across
-              different domains and technologies.
+              A selection of web and mobile products I've contributed to
+              across different domains and technologies.
             </p>
           </div>
         </div>
