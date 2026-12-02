@@ -29,7 +29,7 @@ const projects: Project[] = [
       "Educational mobile application designed for multilingual and offline learning experiences.",
     contribution: "Mobile Development",
     technologies: ["React Native", "TypeScript", "Expo"],
-    impact: "50+ downloads",
+    impact: "100+ downloads",
     image: coachupImg,
     linkLabel: "Google Play",
     linkUrl:
