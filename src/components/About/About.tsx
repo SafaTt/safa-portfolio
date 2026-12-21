@@ -11,41 +11,69 @@ function About() {
         <div className="about__content">
           <div className="about__intro">
             <h2 className="about__title">
-              I build products from idea to production.
+              I turn ideas into reliable web and mobile products.
             </h2>
 
             <div className="about__text">
               <p>
-                I'm a Full-Stack JavaScript Engineer with 3 years of hands-on
-                experience building web and mobile applications for real-world
-                use.
+                I'm a Full-Stack Web & Mobile Engineer with 3+ years
+                of experience building digital products for clients
+                across different industries and international markets.
               </p>
 
               <p>
-                I work across the full product lifecycle, from understanding
-                requirements and designing the architecture to building
-                interfaces, APIs, real-time features, testing, deployment, and
-                maintenance.
+                My work spans frontend, mobile and backend development,
+                using React, React Native, TypeScript and Node.js.
+                I've contributed to the entire development lifecycle,
+                from understanding business requirements and building
+                features to integrating APIs, testing, deployment
+                and ongoing maintenance.
               </p>
 
               <p>
-                What matters to me is not just writing code, but building
-                software that is reliable, maintainable, and useful to the
-                people who use it.
+                I value clean code, maintainable solutions and
+                thoughtful engineering. My goal is to build software
+                that not only works, but solves real problems and
+                delivers lasting value.
               </p>
             </div>
           </div>
 
-          <div className="about__stack">
-            <span>React</span>
-            <span>React Native</span>
-            <span>Node.js</span>
-            <span>TypeScript</span>
-            <span>REST APIs</span>
-            <span>WebSockets</span>
-            <span>MongoDB</span>
-            <span>CI/CD</span>
-          </div>
+         <div className="about__skills">
+  <div className="about__skill-group">
+    <h3>Development Capabilities</h3>
+
+    <div className="about__stack">
+      <span>Requirements Analysis</span>
+      <span>Frontend Development</span>
+      <span>Mobile Development</span>
+      <span>Backend Development</span>
+      <span>API Integration</span>
+      <span>Real-Time Features</span>
+      <span>Testing & Deployment</span>
+      <span>Application Maintenance</span>
+    </div>
+  </div>
+
+  <div className="about__skill-group">
+    <h3>Technical Stack</h3>
+
+    <div className="about__stack">
+      <span>React</span>
+      <span>React Native</span>
+      <span>JavaScript</span>
+      <span>TypeScript</span>
+      <span>Node.js</span>
+      <span>NestJS</span>
+      <span>REST APIs</span>
+      <span>MongoDB</span>
+      <span>WebSockets</span>
+      <span>Redux</span>
+      <span>Firebase Cloud Messaging</span>
+      <span>Docker</span>
+    </div>
+  </div>
+</div>
         </div>
       </div>
     </section>

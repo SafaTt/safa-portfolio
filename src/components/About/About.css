@@ -130,3 +130,21 @@
     font-size: 0.8rem;
   }
 }
+
+.about__skills {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+  margin-top: var(--space-2xl);
+}
+
+.about__skill-group h3 {
+  margin-bottom: var(--space-md);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.about__skill-group .about__stack {
+  margin-top: 0;
+}
