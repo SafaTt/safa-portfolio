@@ -6,8 +6,32 @@ import clictoeatImg from "../../assets/Projects/clictoeat.webp";
 import coachupImg from "../../assets/Projects/coachup.webp";
 import clicclaimImg from "../../assets/Projects/cliclaim.webp";
 import rugbyappImg from "../../assets/Projects/rugbyapp.webp";
+import broilerImg from "../../assets/Projects/broiler.png";
 
 const projects: Project[] = [
+  {
+  id: 5,
+  title: "نبض السوق",
+  organization: "Freelance Project",
+  description:
+    "Poultry market monitoring platform providing regional price tracking, historical data analysis, and interactive market insights across Libya.",
+  contribution: "Full-Stack Web & Mobile Engineer",
+  technologies: [
+    "React",
+    "React Native",
+    "TypeScript",
+    "Vite",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Firebase Cloud Messaging",
+    "Hostinger"
+  ],
+  impact: "Admin Dashboard Deployed",
+  image: broilerImg,
+  linkLabel: "View dashboard",
+  linkUrl: "https://admin.broiler-libya-market.com/",
+},
   {
     id: 1,
     title: "ClicToEat",
@@ -15,7 +39,7 @@ const projects: Project[] = [
     description:
       "Restaurant management and ordering platform built for real-world business operations.",
     contribution: "Full-Stack Web Development",
-    technologies: ["React", "Node.js", "JavaScript", "MongoDB"],
+    technologies: ["React", "Node.js", "Express.js", "JavaScript", "TypeScript", "MongoDB", "Redux", "WebSockets", "Trello", "Github"],
     impact: "Used in Tunisia & Portugal",
     image: clictoeatImg,
     linkLabel: "View live",
@@ -28,7 +52,7 @@ const projects: Project[] = [
     description:
       "Educational mobile application designed for multilingual and offline learning experiences.",
     contribution: "Mobile Development",
-    technologies: ["React Native", "TypeScript", "Expo"],
+    technologies: ["React Native", "Expo", "TypeScript", "i8n", "Lottie", " architecture offline-first", "Github"],
     impact: "100+ downloads",
     image: coachupImg,
     linkLabel: "Google Play",
@@ -56,7 +80,7 @@ const projects: Project[] = [
     description:
       "Real-time mobile application built around interactive sports experiences.",
     contribution: "Full-Stack Development",
-    technologies: ["React Native", "Node.js", "WebSockets"],
+    technologies: ["React Native", " Nest.js", "Express.js", "MongoDB", "Redux", "WebSockets", "GitHub"],
     image: rugbyappImg,
     linkLabel: "View demo",
     linkUrl:
