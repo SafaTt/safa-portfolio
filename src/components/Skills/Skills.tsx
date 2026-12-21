@@ -1,21 +1,62 @@
+
 import "./Skills.css";
 
 const skillGroups = [
   {
-    title: "Frontend & Mobile",
-    skills: ["React", "React Native", "Expo", "Redux"],
+    title: "Frontend Development",
+    skills: [
+      "React",
+      "Next.js",
+      "JavaScript",
+      "TypeScript",
+      "Vite",
+      "HTML5",
+      "CSS3",
+      "Redux",
+      "Zustand",
+    ],
+  },
+  {
+    title: "Mobile Development",
+    skills: [
+      "React Native",
+      "Expo",
+      "Flutter",
+      "Firebase Cloud Messaging",
+    ],
   },
   {
     title: "Backend & APIs",
-    skills: ["Node.js", "Express.js", "Nest.js", "REST APIs", "WebSockets"],
+    skills: [
+      "Node.js",
+      "Express.js",
+      "NestJS",
+      "REST APIs",
+      "WebSockets",
+    ],
   },
   {
-    title: "Data & Services",
-    skills: ["MongoDB", "MySQL", "Firebase", "Appwrite"],
+    title: "Databases & Services",
+    skills: [
+      "MongoDB",
+      "MySQL",
+      "MariaDB",
+      "Firebase",
+      "Appwrite",
+    ],
   },
   {
-    title: "Engineering & Delivery",
-    skills: ["TypeScript", "Git", "GitHub", "Docker", "CI/CD", "Agile"],
+    title: "Tools & Delivery",
+    skills: [
+      "Git",
+      "GitHub",
+      "Docker",
+      "Jira",
+      "Trello",
+      "Postman",
+      "Swagger",
+      "CI/CD",
+    ],
   },
 ];
 
@@ -27,6 +68,7 @@ function Skills() {
           <span className="skills__eyebrow">SKILLS</span>
           <h2 className="skills__title">What I work with</h2>
         </div>
+
         <div className="skills__list">
           {skillGroups.map((group, index) => (
             <div className="skills__group" key={group.title}>
@@ -34,7 +76,9 @@ function Skills() {
                 {String(index + 1).padStart(2, "0")}
               </span>
 
-              <h3 className="skills__group-title">{group.title}</h3>
+              <h3 className="skills__group-title">
+                {group.title}
+              </h3>
 
               <div className="skills__items">
                 {group.skills.map((skill) => (

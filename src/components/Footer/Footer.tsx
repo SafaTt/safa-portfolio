@@ -8,7 +8,7 @@ function Footer() {
       <div className="container footer__content">
         <div className="footer__identity">
           <span className="footer__name">SAFA TOUIL</span>
-          <span className="footer__role">Full-Stack JavaScript Engineer</span>
+          <span className="footer__role">Full-Stack Web & Mobile Engineer</span>
         </div>
 
         <div className="footer__links">
