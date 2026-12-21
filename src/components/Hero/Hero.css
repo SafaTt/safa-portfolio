@@ -98,12 +98,11 @@
 }
 
 .hero__stat span {
-  max-width: 120px;
+  max-width: 135px;
   color: var(--color-text-muted);
   font-size: 0.75rem;
   line-height: 1.4;
 }
-
 /* Visual */
 
 .hero__visual {
@@ -195,4 +194,7 @@
   .hero__image {
     width: min(100%, 320px);
   }
+  .hero__stats {
+  flex-wrap: wrap;
+}
 }

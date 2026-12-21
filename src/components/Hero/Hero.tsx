@@ -6,16 +6,20 @@ function Hero() {
     <section className="hero">
       <div className="container hero__inner">
         <div className="hero__content">
-          <p className="hero__eyebrow">FULL-STACK JAVASCRIPT ENGINEER</p>
+          <p className="hero__eyebrow">
+            FULL-STACK WEB & MOBILE ENGINEER
+          </p>
 
           <h1 className="hero__title">
             Building software that gets used.
           </h1>
 
           <p className="hero__description">
-            Full-stack engineer with 3 years of experience building and
-            shipping production web & mobile applications with React,
-            React Native and Node.js.
+            Full-Stack Web & Mobile Engineer with 3+ years of
+            experience designing, building and delivering
+            production applications for international clients.
+            Working across React, React Native, TypeScript and
+            Node.js, from frontend experiences to backend services.
           </p>
 
           <div className="hero__actions">
@@ -34,13 +38,13 @@ function Hero() {
             </div>
 
             <div className="hero__stat">
-              <strong>150+</strong>
-              <span>Google Play Downloads</span>
+              <strong>4</strong>
+              <span>Client Countries</span>
             </div>
 
             <div className="hero__stat">
-              <strong>2</strong>
-              <span>Countries</span>
+              <strong>4</strong>
+              <span>Featured Projects</span>
             </div>
           </div>
         </div>
